@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        tools:context=".ui.perfil03"> <!-- Ajusta el context a tu paquete si es necesario -->
+
+        <ImageView
+            android:id="@+id/buttonBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_baseline_arrow_back_24"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/textViewProfileTitle"
+            app:layout_constraintBottom_toBottomOf="@id/textViewProfileTitle"
+            android:contentDescription="Volver atrás" />
+
+        <TextView
+            android:id="@+id/textViewProfileTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mi perfil"
+            android:textColor="@android:color/black"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/viewAccent"
+            android:layout_width="40dp"
+            android:layout_height="4dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFA500"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textViewProfileTitle" />
+
+        <TextView
+            android:id="@+id/textViewObjective"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="¿En qué grupo muscular quieres enfocarte?"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/viewAccent" />
+
+        <!-- Usamos un GridLayout para las opciones -->
+        <GridLayout
+            android:id="@+id/gridLayoutMuscles"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:columnCount="2"
+            app:layout_constraintTop_toBottomOf="@id/textViewObjective"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Opción Balanceado -->
+            <LinearLayout
+                android:id="@+id/optionBalanceado"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:background="@drawable/chip_background_selector"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Balanceado"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Recomendado"
+                    android:textColor="@android:color/darker_gray"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- Opción Pecho -->
+            <TextView
+                android:id="@+id/optionPecho"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:text="Pecho"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:background="@drawable/chip_background_selector"
+                android:padding="16dp" />
+
+            <!-- Opción Espalda -->
+            <TextView
+                android:id="@+id/optionEspalda"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:text="Espalda"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:background="@drawable/chip_background_selector"
+                android:padding="16dp" />
+
+            <!-- Opción Brazos -->
+            <TextView
+                android:id="@+id/optionBrazos"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:text="Brazos"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:background="@drawable/chip_background_selector"
+                android:padding="16dp" />
+
+            <!-- Opción Piernas -->
+            <TextView
+                android:id="@+id/optionPiernas"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:text="Piernas"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:background="@drawable/chip_background_selector"
+                android:padding="16dp" />
+
+            <!-- Opción Abdomen -->
+            <TextView
+                android:id="@+id/optionAbdomen"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:text="Abdomen"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:background="@drawable/chip_background_selector"
+                android:padding="16dp" />
+
+            <!-- Opción Glúteos -->
+            <TextView
+                android:id="@+id/optionGluteos"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:text="Glúteos"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:background="@drawable/chip_background_selector"
+                android:padding="16dp" />
+
+        </GridLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonContinuar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:text="Continuar"
+            android:backgroundTint="#FFA500"
+            android:textColor="@android:color/white"
+            app:cornerRadius="24dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

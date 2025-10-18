@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Estado cuando la vista está seleccionada -->
+    <item android:state_selected="true"
+        android:drawable="@drawable/chip_background_selected" />
+    <!-- Estado por defecto -->
+    <item android:drawable="@drawable/chip_background_default" />
+</selector>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.kigym.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_navigation_home_to_login"
+            app:destination="@id/login"
+            app:popUpTo="@id/login" />
+        <action
+            android:id="@+id/action_navigation_home_to_registro"
+            app:destination="@id/registro"
+            app:popUpTo="@id/registro"/>
+
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.example.kigym.ui.notifications.NotificationsFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_notifications" />
+    <fragment
+        android:id="@+id/login"
+        android:name="com.example.kigym.ui.login"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_login_to_perfil02"
+            app:destination="@id/perfil02" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/registro"
+        android:name="com.example.kigym.ui.home.registro"
+        android:label="fragment_registro"
+        tools:layout="@layout/fragment_registro" >
+        <action
+            android:id="@+id/action_registro_to_login2"
+            app:destination="@id/login" />
+    </fragment>
+    <action
+        android:id="@+id/action_registro_to_login"
+        app:destination="@id/login"
+        app:popUpTo="@id/login" />
+
+    <fragment
+        android:id="@+id/perfil02"
+        android:name="com.example.kigym.ui.perfil02"
+        android:label="fragment_perfil02"
+        tools:layout="@layout/fragment_perfil02" >
+        <action
+            android:id="@+id/action_perfil02_to_perfil03"
+            app:destination="@id/perfil03" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/perfil03"
+        android:name="com.example.kigym.ui.perfil03"
+        android:label="fragment_perfil03"
+        tools:layout="@layout/fragment_perfil03" >
+        <action
+            android:id="@+id/action_perfil03_to_perfil04"
+            app:destination="@id/perfil04" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/perfil04"
+        android:name="com.example.kigym.ui.perfil04"
+        android:label="fragment_perfil04"
+        tools:layout="@layout/fragment_perfil04" >
+        <action
+            android:id="@+id/action_perfil04_to_perfil05"
+            app:destination="@id/perfil05" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/perfil05"
+        android:name="com.example.kigym.ui.perfil05"
+        android:label="fragment_perfil05"
+        tools:layout="@layout/fragment_perfil05" >
+        <action
+            android:id="@+id/action_perfil05_to_navigation_notifications"
+            app:destination="@id/navigation_notifications" />
+    </fragment>
+
+
+
+</navigation>

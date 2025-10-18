@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:padding="24dp"
+    tools:context=".ui.login">
+
+    <!-- Este LinearLayout agrupa el contenido que SÍ va centrado -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:layout_centerInParent="true">
+
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Es bueno verte otra vez :)"
+            android:textColor="@android:color/black"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textViewSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="32dp"
+            android:text="Inicia sesión con tu cuenta"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="16sp" />
+
+        <!-- Botón de Google -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonGoogle"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton.Icon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Continuar con Google"
+            android:textColor="@android:color/black"
+            app:cornerRadius="24dp"
+            app:icon="@drawable/ic_baseline_google_24"
+            app:iconPadding="16dp"
+            app:iconTint="@null"
+            app:strokeColor="@android:color/darker_gray"/>
+
+        <!-- Botón de Facebook -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonFacebook"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton.Icon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Continuar con Facebook"
+            android:textColor="@android:color/black"
+            app:cornerRadius="24dp"
+            app:icon="@drawable/ic_baseline_facebook_24"
+            app:iconPadding="16dp"
+            app:iconTint="@null"
+            app:strokeColor="@android:color/darker_gray"/>
+
+        <!-- Botón de Email -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonEmail"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton.Icon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Continuar con el E-mail"
+            android:textColor="@android:color/black"
+            app:cornerRadius="24dp"
+            app:icon="@drawable/ic_baseline_email_24"
+            app:iconPadding="16dp"
+            app:iconTint="@color/black"
+            app:strokeColor="@android:color/darker_gray"/>
+
+        <!-- EL BOTÓN "CONTINUAR" YA NO VA AQUÍ -->
+
+    </LinearLayout>
+
+    <!-- Texto legal en la parte inferior de la pantalla -->
+    <TextView
+        android:id="@+id/textViewLegal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:gravity="center"
+        android:text="Al continuar, acepta nuestros Términos de uso y Políticas de privacidad."
+        android:textColor="@android:color/darker_gray"
+        android:textSize="12sp" />
+
+    <!-- CORRECCIÓN: Botón 'Continuar' ahora es hijo del RelativeLayout -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonContinuar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/textViewLegal"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#FFA500"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:text="Continuar"
+        android:textColor="@android:color/white"
+        app:cornerRadius="24dp" />
+
+</RelativeLayout>
+
